@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SparkFix | Find your electrical problem</title>
+<meta name="description" content="Pick your electrical problem and get matched with a certified electrician. Call back within 30 minutes.">
+<meta property="og:title" content="SparkFix | Find your electrical problem"><meta property="og:type" content="website"><meta property="og:image" content="https://images.unsplash.com/photo-1758101755915-462eddc23f57?auto=format&fit=crop&w=1200&q=75">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="icon" href="../assets/images/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon-16.png"><link rel="apple-touch-icon" href="../assets/images/favicon-180.png">
+<link href="../assets/css/style.css" rel="stylesheet">
+<link href="../assets/css/dark-mode.css" rel="stylesheet">
+<link href="../assets/css/rtl.css" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Electrician","name":"SparkFix Electricians","telephone":"+91-00000-00000","areaServed":"Chennai","openingHours":"Mo-Su 07:00-21:00"}</script>
+</head>
+<body>
+<a class="visually-hidden-focusable" href="#main">Skip to content</a>
+<header class="sticky-top site-header">
+<div class="topbar d-none d-lg-block"><div class="container d-flex justify-content-between py-2"><span><i class="bi bi-clock"></i> Open 7 am to 9 pm, every day</span><span><i class="bi bi-shield-check"></i> Licensed, insured, 1-year warranty</span><a href="tel:+910000000000"><i class="bi bi-telephone-fill"></i> +91 00000 00000</a></div></div>
+<nav class="navbar navbar-expand-lg main-nav" aria-label="Main"><div class="container">
+<a class="navbar-brand" href="index.html"><img class="brand-logo" src="../assets/images/logo.png" alt="SparkFix Electrician &amp; Home Wiring Service" width="648" height="250"></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav mx-auto"><li class="nav-item dropdown"><a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="index.html"><i class="bi bi-house-door"></i> Home 1: General</a></li><li><a class="dropdown-item active" href="home-2.html"><i class="bi bi-search-heart"></i> Home 2: Find your problem</a></li></ul></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><a class="nav-link" href="services.html">Services</a></li><li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li><li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul>
+<div class="d-flex flex-wrap gap-2 align-items-center nav-actions">
+<button class="btn btn-outline-secondary btn-sm" id="themeBtn" type="button" aria-label="Switch light or dark mode"><i class="bi bi-moon-stars"></i></button>
+<button class="btn btn-outline-secondary btn-sm" id="dirBtn" type="button" aria-label="Switch text direction">RTL</button>
+<a class="btn btn-danger btn-sm" href="tel:+910000000000"><i class="bi bi-telephone-fill"></i> Emergency</a>
+<a class="btn btn-spark btn-sm" href="contact.html">Book now</a>
+</div></div></div></nav></header>
+<main id="main">
+  <!-- ===== SECTION: Something wrong with your power? Tell us what you see. ===== -->
+  <section class="find-hero">
+    <!-- BANNER IMAGE: change the photo by editing src (and srcset) below -->
+    <img
+      src="../assets/images/home2.jpg"
+      srcset="../assets/images/home2.jpg 800w, ../assets/images/home2.jpg 1600w"
+      sizes="100vw"
+      width="1600"
+      height="800"
+      alt=""
+      class="bg"
+      fetchpriority="high">
+    <div class="container">
+      <div class="find-in text-center">
+        <span class="eyebrow justify-content-center">Find your problem</span>
+        <h1>Something wrong with your power? Tell us what you see.</h1>
+        <p class="lead mx-auto mt-3 mb-4">Pick your problem and we match you with the right certified electrician.</p>
+        <form class="callbar" novalidate data-validate>
+          <div class="cb-f">
+            <label class="visually-hidden" for="qs">What do you need?</label>
+            <i class="bi bi-lightning-charge-fill"></i>
+            <select id="qs" class="form-select" required>
+              <option value="">What do you need?</option>
+              <option>Home wiring</option>
+              <option>Fan fitting</option>
+              <option>Light fitting</option>
+              <option>Switchboard repair</option>
+              <option>Safety check</option>
+              <option>Emergency repair</option>
+            </select>
+            <div class="invalid-feedback">Please choose a service.</div>
+          </div>
+          <div class="cb-f">
+            <label class="visually-hidden" for="qp">Phone number</label>
+            <i class="bi bi-telephone-fill"></i>
+            <input id="qp" class="form-control" type="tel" inputmode="numeric" pattern="[0-9]{10}" placeholder="10-digit phone number" required>
+            <div class="invalid-feedback">Please enter a 10-digit phone number.</div>
+          </div>
+          <button class="btn btn-spark btn-lg">Call me back</button>
+          <div class="form-ok alert alert-success d-none mb-0" role="status">Thank you. We will call you soon.</div>
+        </form>
+        <p class="find-note">Free, no obligation. Average callback 30 minutes. Or tap what you see:</p>
+        <div class="symptoms">
+          <a class="symptom" href="#problems"><i class="bi bi-fan"></i>Noisy fan</a>
+          <a class="symptom" href="#problems"><i class="bi bi-lightbulb"></i>Flickering lights</a>
+          <a class="symptom" href="#problems"><i class="bi bi-toggles"></i>Hot switch</a>
+          <a class="symptom" href="#problems"><i class="bi bi-power"></i>Tripping MCB</a>
+          <a class="symptom hot" href="#problems"><i class="bi bi-exclamation-triangle"></i>Burning smell</a>
+        </div>
+        <div class="find-proof">
+          <span class="av-stack">
+            <span class="av ph-img">
+              <img
+                src="../assets/images/catherine.jpg"
+                width="80"
+                height="80"
+                alt="catherine R."
+                loading="lazy"
+                decoding="async">
+            </span>
+            <span class="av ph-img">
+              <img
+                src="../assets/images/walter.jpg"
+                width="80"
+                height="80"
+                alt="Walter M."
+                loading="lazy"
+                decoding="async">
+            </span>
+            <span class="av ph-img">
+              <img
+                src="../assets/images/jefrina.jpg"
+                width="80"
+                height="80"
+                alt="Jefrina S."
+                loading="lazy"
+                decoding="async">
+            </span>
+          </span>
+          <span class="small"><strong>4.9 / 5</strong> from 1,200+ happy homes <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== SECTION: Is it an emergency? ===== -->
+  <section class="py-6">
+    <div class="container">
+      <div class="sh center mb-5 rv">
+        <span class="eyebrow">Step 1</span>
+        <h2>Is it an emergency?</h2>
+        <p>Take ten seconds to check. It decides how fast we come.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-6 rv">
+          <div class="triage red">
+            <div class="triage-h">
+              <span class="badge-dot"></span>
+              <h3>Call us now</h3>
+            </div>
+            <p>Switch off the main switch first, then call. We answer 24/7.</p>
+            <ul class="triage-list">
+              <li><i class="bi bi-lightning-charge"></i><span>Sparks or a burning smell</span></li>
+              <li><i class="bi bi-person-exclamation"></i><span>Electric shock from a switch or appliance</span></li>
+              <li><i class="bi bi-fire"></i><span>Hot, melted or blackened switchboard</span></li>
+              <li><i class="bi bi-droplet"></i><span>Water on a switchboard or wiring</span></li>
+              <li><i class="bi bi-power"></i><span>Sudden power loss in the whole house</span></li>
+            </ul>
+            <a class="btn btn-danger btn-lg" href="tel:+910000000000"><i class="bi bi-telephone-fill"></i> Call emergency line</a>
+          </div>
+        </div>
+        <div class="col-lg-6 rv">
+          <div class="triage blue">
+            <div class="triage-h">
+              <span class="badge-dot ok"></span>
+              <h3>Safe to book a visit</h3>
+            </div>
+            <p>Not urgent, but worth fixing soon. Pick a time that suits you.</p>
+            <ul class="triage-list">
+              <li><i class="bi bi-lightbulb"></i><span>Lights flicker or go dim</span></li>
+              <li><i class="bi bi-fan"></i><span>Fan is slow, noisy or wobbling</span></li>
+              <li><i class="bi bi-toggles"></i><span>MCB trips now and then</span></li>
+              <li><i class="bi bi-plug"></i><span>Need new lights, fans or sockets</span></li>
+              <li><i class="bi bi-clipboard2-check"></i><span>Routine safety check</span></li>
+            </ul>
+            <a class="btn btn-spark btn-lg" href="contact.html"><i class="bi bi-calendar-check"></i> Book a visit</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== SECTION: What is the problem? ===== -->
+  <section class="py-6 alt" id="problems">
+    <div class="container">
+      <div class="sh mb-4 rv">
+        <span class="eyebrow">Step 2</span>
+        <h2>What is the problem?</h2>
+        <p>Pick what you see. We send the right electrician.</p>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mb-4 cats" role="group" aria-label="Filter problems">
+        <button type="button" class="cat on" data-cat="All">All</button>
+        <button type="button" class="cat" data-cat="Fans">Fans</button>
+        <button type="button" class="cat" data-cat="Lights">Lights</button>
+        <button type="button" class="cat" data-cat="Switchboard">Switchboard</button>
+        <button type="button" class="cat" data-cat="Wiring">Wiring</button>
+      </div>
+      <div class="row g-3 g-lg-4" id="posts">
+        <div class="col-md-6 col-lg-3 post" data-cat="Fans">
+          <a class="pf lift" href="contact.html">
+            <span class="sev sev-r">Routine</span>
+            <i class="bi bi-fan"></i>
+            <strong>My fan is slow or noisy</strong>
+            <p>Usually a weak capacitor, loose blades or a worn regulator.</p>
+            <span class="pf-go">We send: <b>Fan fitting</b> <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3 post" data-cat="Lights">
+          <a class="pf lift" href="contact.html">
+            <span class="sev sev-s">Soon</span>
+            <i class="bi bi-lightning"></i>
+            <strong>Lights flicker or go dim</strong>
+            <p>Often a loose connection or an overloaded circuit.</p>
+            <span class="pf-go">We send: <b>Safety check</b> <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3 post" data-cat="Switchboard">
+          <a class="pf lift" href="contact.html">
+            <span class="sev sev-u">Urgent</span>
+            <i class="bi bi-toggles"></i>
+            <strong>Switch is hot or sparks</strong>
+            <p>A loose or burnt contact. Stop using it until checked.</p>
+            <span class="pf-go">We send: <b>Switchboard repair</b> <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3 post" data-cat="Switchboard">
+          <a class="pf lift" href="contact.html">
+            <span class="sev sev-s">Soon</span>
+            <i class="bi bi-power"></i>
+            <strong>MCB keeps tripping</strong>
+            <p>Too much load, or a fault in an appliance or wire.</p>
+            <span class="pf-go">We send: <b>Safety check</b> <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3 post" data-cat="Lights">
+          <a class="pf lift" href="contact.html">
+            <span class="sev sev-r">Routine</span>
+            <i class="bi bi-lightbulb"></i>
+            <strong>I need new lights fitted</strong>
+            <p>Tube lights, LEDs and decorative lights, fitted and tested.</p>
+            <span class="pf-go">We send: <b>Light fitting</b> <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3 post" data-cat="Wiring">
+          <a class="pf lift" href="contact.html">
+            <span class="sev sev-r">Routine</span>
+            <i class="bi bi-house-gear"></i>
+            <strong>Whole house wiring</strong>
+            <p>New build or full rewiring with proper earthing.</p>
+            <span class="pf-go">We send: <b>Home wiring</b> <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3 post" data-cat="Wiring">
+          <a class="pf lift" href="contact.html">
+            <span class="sev sev-u">Urgent</span>
+            <i class="bi bi-exclamation-triangle"></i>
+            <strong>Burning smell from a wall</strong>
+            <p>Overheating wire inside the wall. Switch off and call us.</p>
+            <span class="pf-go">We send: <b>Emergency repair</b> <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="col-md-6 col-lg-3 post" data-cat="Wiring">
+          <a class="pf lift" href="contact.html">
+            <span class="sev sev-r">Routine</span>
+            <i class="bi bi-outlet"></i>
+            <strong>Not enough sockets</strong>
+            <p>Add points where you need them without messy extensions.</p>
+            <span class="pf-go">We send: <b>Home wiring</b> <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+      <p class="text-body-secondary d-none mt-4" id="noposts">Nothing here yet.</p>
+    </div>
+  </section>
+  <!-- ===== SECTION: We match, you relax ===== -->
+  <section class="py-6">
+    <div class="container">
+      <div class="row g-4 g-lg-5 align-items-center">
+        <div class="col-lg-6 rv">
+          <div class="split-wrap">
+            <div class="split-img">
+              <img
+                src="../assets/images/step3.jpg"
+                srcset="../assets/images/step3.jpg 450w, ../assets/images/step3.jpg 900w, ../assets/images/step3.jpg 1800w"
+                sizes="(min-width:992px) 50vw, 100vw"
+                width="900"
+                height="720"
+                alt="Open electrical panel with circuit breakers"
+                class="w-100 h-100 object-fit-cover"
+                loading="lazy"
+                decoding="async">
+            </div>
+            <div class="float-card a"><i class="bi bi-person-check-fill"></i><span><strong>Matched in minutes</strong>Right expert, right job</span></div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="rv">
+            <span class="eyebrow">Step 3</span>
+            <h2>We match, you relax</h2>
+            <p class="text-body-secondary mt-3 mb-4">No guessing which service you need. We read your problem and send the person who fixes it every day.</p>
+          </div>
+          <ol class="list-unstyled d-grid gap-3 mb-0">
+            <li class="match-step rv">
+              <span class="icon"><i class="bi bi-chat-dots"></i></span>
+              <div>
+                <strong>Tell us what you see</strong>
+                <p class="mb-0 text-body-secondary">Pick the problem above or describe it in your own words.</p>
+              </div>
+            </li>
+            <li class="match-step rv">
+              <span class="icon"><i class="bi bi-person-check"></i></span>
+              <div>
+                <strong>We match the right expert</strong>
+                <p class="mb-0 text-body-secondary">A certified electrician who handles that exact job.</p>
+              </div>
+            </li>
+            <li class="match-step rv">
+              <span class="icon"><i class="bi bi-patch-check"></i></span>
+              <div>
+                <strong>Fixed, tested, guaranteed</strong>
+                <p class="mb-0 text-body-secondary">You approve the price first. Every job has a 1-year warranty.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== SECTION: Know your wires ===== -->
+  <section class="py-6 alt">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-5 rv journey-left">
+          <span class="eyebrow">Safety</span>
+          <h2>Know your wires</h2>
+          <p class="text-body-secondary mt-3">Typical colours in a home. Older homes can differ, so never touch wires yourself.</p>
+          <div class="split-img mt-4 d-none d-lg-block">
+            <img
+              src="../assets/images/wires.jpg"
+              srcset="../assets/images/wires.jpg 400w, ../assets/images/wires.jpg 800w, ../assets/images/wires.jpg 1600w"
+              sizes="40vw"
+              width="800"
+              height="640"
+              alt="Bundle of coloured electrical wires"
+              class="w-100 h-100 object-fit-cover"
+              loading="lazy"
+              decoding="async">
+          </div>
+        </div>
+        <div class="col-lg-7 journey-right">
+          <div class="row g-3">
+            <div class="col-6 rv">
+              <div class="wire" style="--w:#d62828"><i></i><strong>Red or brown</strong><span>Live. Carries power to your switch.</span></div>
+            </div>
+            <div class="col-6 rv">
+              <div class="wire" style="--w:#1b1b1b"><i></i><strong>Black or blue</strong><span>Neutral. Brings power back.</span></div>
+            </div>
+            <div class="col-6 rv">
+              <div class="wire" style="--w:#2e9e5b"><i></i><strong>Green</strong><span>Earth. Safety wire against shocks.</span></div>
+            </div>
+            <div class="col-6 rv">
+              <div class="wire" style="--w:#f2b705"><i></i><strong>Yellow</strong><span>Often a third live wire in 3-phase supply.</span></div>
+            </div>
+          </div>
+          <div class="safe-note rv">
+            <i class="bi bi-exclamation-triangle-fill"></i>
+            <div>
+              <strong>Never touch wires yourself</strong>
+              <p>Colours can differ in older homes. If you see bare, hot or burnt wires, switch off the main and call us.</p>
+            </div>
+            <a class="btn btn-spark" href="contact.html">Book a safe check</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== SECTION: Homes that trust us ===== -->
+  <section class="py-6">
+    <div class="container">
+      <div class="sh mb-5 rv">
+        <span class="eyebrow">Reviews</span>
+        <h2>Homes that trust us</h2>
+        <p>Placeholder reviews. Replace with real ones.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 rv">
+          <div class="rating-card">
+            <strong class="big">4.9</strong>
+            <div class="stars fs-5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="small mb-3">Based on 1,200+ reviews (sample)</p>
+            <div class="bar-row">
+              <span>5&#9733;</span>
+              <div class="bar"><i style="width:92%"></i></div>
+              <span>92%</span>
+            </div>
+            <div class="bar-row">
+              <span>4&#9733;</span>
+              <div class="bar"><i style="width:6%"></i></div>
+              <span>6%</span>
+            </div>
+            <div class="bar-row">
+              <span>3&#9733;</span>
+              <div class="bar"><i style="width:2%"></i></div>
+              <span>2%</span>
+            </div>
+            <div class="bar-row">
+              <span>2&#9733;</span>
+              <div class="bar"><i style="width:0%"></i></div>
+              <span>0%</span>
+            </div>
+            <div class="bar-row">
+              <span>1&#9733;</span>
+              <div class="bar"><i style="width:0%"></i></div>
+              <span>0%</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8 d-grid gap-3">
+          <figure class="rev-row rv">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              <p>He explained the problem in simple words and showed me the faulty wire. Price was as promised.</p>
+            </blockquote>
+            <figcaption class="d-flex align-items-center gap-3">
+              <span class="av ph-img">
+                <img
+                  src="../assets/images/catherine.jpg"
+                  srcset="../assets/images/catherine.jpg 48w, ../assets/images/catherine.jpg 96w, ../assets/images/catherine.jpg 192w"
+                  sizes="48px"
+                  width="96"
+                  height="96"
+                  alt="Catherine R."
+                  class=""
+                  loading="lazy"
+                  decoding="async">
+              </span>
+              <span><strong>Catherine R.</strong><br><small>America</small></span>
+            </figcaption>
+          </figure>
+          <figure class="rev-row rv">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              <p>Fan and lights fitted in one visit. Clean work, and they cleaned up after.</p>
+            </blockquote>
+            <figcaption class="d-flex align-items-center gap-3">
+              <span class="av ph-img">
+                <img
+                  src="../assets/images/walter.jpg"
+                  srcset="../assets/images/walter.jpg 48w, ../assets/images/walter.jpg 96w, ../assets/images/walter.jpg 192w"
+                  sizes="48px"
+                  width="96"
+                  height="96"
+                  alt="Walter M."
+                  class=""
+                  loading="lazy"
+                  decoding="async">
+              </span>
+              <span><strong>Walter M.</strong><br><small>Dubai</small></span>
+            </figcaption>
+          </figure>
+          <figure class="rev-row rv">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote>
+              <p>Called at night for sparks. Electrician reached in 40 minutes.</p>
+            </blockquote>
+            <figcaption class="d-flex align-items-center gap-3">
+              <span class="av ph-img">
+                <img
+                  src="../assets/images/jefrina.jpg"
+                  srcset="../assets/images/jefrina.jpg 48w, ../assets/images/jefrina.jpg 96w, ../assets/images/jefrina.jpg 192w"
+                  sizes="48px"
+                  width="96"
+                  height="96"
+                  alt="Jefrina S."
+                  class=""
+                  loading="lazy"
+                  decoding="async">
+              </span>
+              <span><strong>Jefrina S.</strong><br><small>America</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== SECTION: Typical costs, up front ===== -->
+  <section class="py-6 alt">
+    <div class="container">
+      <div class="sh mb-5 rv">
+        <span class="eyebrow">Pricing</span>
+        <h2>Typical costs, up front</h2>
+        <p>Sample prices. Final price is confirmed before work starts.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 rv">
+          <div class="pc">
+            <h3>Visit and check</h3>
+            <p class="amt">&#8377;199</p>
+            <p>Find the fault. Adjusted from the final bill.</p>
+            <a href="contact.html" class="btn btn-outline-dark2 w-100">Book this</a>
+          </div>
+        </div>
+        <div class="col-md-4 rv">
+          <div class="pc pc-hot">
+            <span class=ribbon>Most booked</span>
+            <h3>Fan fitting</h3>
+            <p class="amt">&#8377;349</p>
+            <p>Per fan, fitted and tested.</p>
+            <a href="contact.html" class="btn btn-spark w-100">Book this</a>
+          </div>
+        </div>
+        <div class="col-md-4 rv">
+          <div class="pc">
+            <h3>Switchboard repair</h3>
+            <p class="amt">&#8377;499</p>
+            <p>Labour. Parts cost extra.</p>
+            <a href="contact.html" class="btn btn-outline-dark2 w-100">Book this</a>
+          </div>
+        </div>
+      </div>
+      <p class="mt-4 mb-0 text-center mx-auto"><a href="pricing.html">See the full pricing guide <i class="bi bi-arrow-right"></i></a></p>
+    </div>
+  </section>
+  <!-- ===== SECTION: Recent jobs ===== -->
+  <section class="py-6">
+    <div class="container">
+      <div class="sh mb-5 rv">
+        <span class="eyebrow">Our work</span>
+        <h2>Recent jobs</h2>
+        <p>A few homes we made safer this month.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 rv">
+          <figure class="job lift h-100">
+            <span class="ph-img ">
+              <img
+                src="../assets/images/Switchboard upgrade.jpg"
+                srcset="../assets/images/Switchboard upgrade.jpg 400w, ../assets/images/Switchboard upgrade.jpg 800w, ../assets/images/Switchboard upgrade.jpg 1600w"
+                sizes="(min-width:992px) 33vw, 100vw"
+                width="800"
+                height="600"
+                alt="Switchboard upgrade"
+                class=""
+                loading="lazy"
+                decoding="async">
+            </span>
+            <figcaption><strong>Switchboard upgrade</strong><br><span>Old board replaced with new MCBs. Done in 3 hours.</span></figcaption>
+          </figure>
+        </div>
+        <div class="col-md-6 col-lg-4 rv">
+          <figure class="job lift h-100">
+            <span class="ph-img ">
+              <img
+                src="../assets/images/Four fans fitted.jpg"
+                srcset="../assets/images/Four fans fitted.jpg 400w, ../assets/images/Four fans fitted.jpg 800w, ../assets/images/Four fans fitted.jpg 1600w"
+                sizes="(min-width:992px) 33vw, 100vw"
+                width="800"
+                height="600"
+                alt="Four fans fitted"
+                class=""
+                loading="lazy"
+                decoding="async">
+            </span>
+            <figcaption><strong>Four fans fitted</strong><br><span>Ceiling fans with regulators in a 2BHK.</span></figcaption>
+          </figure>
+        </div>
+        <div class="col-md-6 col-lg-4 rv">
+          <figure class="job lift h-100">
+            <span class="ph-img ">
+              <img
+                src="../assets/images/Full rewiring.jpg"
+                srcset="../assets/images/Full rewiring.jpg 400w, ../assets/images/Full rewiring.jpg 800w, ../assets/images/Full rewiring.jpg 1600w"
+                sizes="(min-width:992px) 33vw, 100vw"
+                width="800"
+                height="600"
+                alt="Full rewiring"
+                class=""
+                loading="lazy"
+                decoding="async">
+            </span>
+            <figcaption><strong>Full rewiring</strong><br><span>Two-floor house rewired with earthing.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== SECTION: Where we work ===== -->
+  <section class="py-6 alt">
+    <div class="container">
+      <div class="row g-4 g-lg-5 align-items-center">
+        <div class="col-lg-5 rv">
+          <span class="eyebrow">Coverage</span>
+          <h2>Where we work</h2>
+          <p class="text-body-secondary">We cover these areas. Not listed? Call us and ask.</p>
+        </div>
+        <div class="col-lg-7 d-flex flex-wrap gap-2 rv">
+          <span class="chip"><i class="bi bi-geo-alt-fill"></i> Dubai</span>
+          <span class="chip"><i class="bi bi-geo-alt-fill"></i> America</span>
+          <span class="chip"><i class="bi bi-geo-alt-fill"></i> New York</span>
+          <span class="chip"><i class="bi bi-geo-alt-fill"></i> London</span>
+          <span class="chip"><i class="bi bi-geo-alt-fill"></i> Japan</span>
+          <span class="chip"><i class="bi bi-geo-alt-fill"></i> Italy</span>
+          <span class="chip"><i class="bi bi-geo-alt-fill"></i> Singapore</span>
+          <span class="chip"><i class="bi bi-geo-alt-fill"></i> India</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== SECTION: Ready to fix it safely? ===== -->
+  <section class="cta py-6">
+    <!-- BANNER IMAGE: change the photo by editing src (and srcset) below -->
+    <img
+      src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1600&q=75"
+      srcset="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1600&q=75 1600w, https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=3200&q=75 3200w"
+      sizes="100vw"
+      width="1600"
+      height="700"
+      alt=""
+      class="bg"
+      loading="lazy"
+      decoding="async">
+    <div class="container text-center rv">
+      <h2>Ready to fix it safely?</h2>
+      <p class="mb-4">Tell us the problem. We call back within 30 minutes.</p>
+      <a class="btn btn-spark btn-lg" href="contact.html">Book a visit</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container pt-5 pb-4"><div class="row g-5">
+<div class="col-lg-4"><a class="navbar-brand" href="index.html"><img class="brand-logo" src="../assets/images/logo.png" alt="SparkFix Electrician &amp; Home Wiring Service" width="648" height="250"></a><p class="mt-3">Certified electricians for homes and small shops. Clear price before work starts. One-year warranty.</p>
+<div class="d-flex gap-2"><a class="soc" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a class="soc" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a class="soc" href="https://wa.me/910000000000" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a><a class="soc" href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a></div></div>
+<div class="col-6 col-lg-2"><h3>Services</h3><ul class="list-unstyled"><li><a href="services.html#wiring">Home wiring</a></li><li><a href="services.html#fan">Fan fitting</a></li><li><a href="services.html#light">Light fitting</a></li><li><a href="services.html#board">Switchboard repair</a></li><li><a href="services.html#emergency">Emergency repair</a></li><li><a href="services.html#inspect">Safety check</a></li></ul></div>
+<div class="col-6 col-lg-2"><h3>Pages</h3><ul class="list-unstyled"><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div class="col-lg-4"><h3>Need help now?</h3><a class="foot-call" href="tel:+910000000000"><i class="bi bi-telephone-fill"></i><span>Emergency line, 24/7<strong>+91 00000 00000</strong></span></a><p class="mt-3 mb-0"><i class="bi bi-clock"></i> Open 7 am to 9 pm, every day<br><i class="bi bi-geo-alt"></i> Your address, your city</p></div>
+</div><div class="foot-bar d-flex flex-wrap justify-content-between gap-2 mt-5 pt-3"><span>&copy; 2026 SparkFix Electricians. All rights reserved.</span><span><a href="#">Privacy</a> &nbsp; <a href="#">Terms</a> &nbsp; <span class="opacity-75">Photos: <a href="https://unsplash.com" rel="noopener">Unsplash</a></span></span></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/main.js"></script>
+</body></html>
